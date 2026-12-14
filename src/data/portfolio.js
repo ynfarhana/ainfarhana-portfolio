@@ -397,6 +397,11 @@ export const leadership = [
       'Tracked secretariat attendance and coordinated departmental progress to support event preparations.',
       'Oversaw departmental progress, particularly the Stage Management & Activities (PEPA) department, to ensure tasks were completed according to schedule.',
     ],
+    image: {
+      src: '/leadership/secretary-glow-paint-run.jpg',
+      alt: 'Large group photo of the event committee in matching black and orange shirts, standing and seated in front of a stage screen reading Glow Paint Run 2026',
+      caption: 'Committee photo at Glow Paint Run 2026',
+    },
   },
   {
     role: 'Head of Department, Stage Management & Activities (PEPA)',
@@ -408,6 +413,11 @@ export const leadership = [
       'Tracked and calculated revenue generated from departmental activities.',
       'Coordinated with performing artists to ensure smooth stage performances and event transitions.',
     ],
+    image: {
+      src: '/leadership/pepa-koridor-niaga.jpg',
+      alt: 'Committee members in matching teal event shirts posing on stage with performing artists, in front of a large screen showing the Koridor Niaga 2026 line-up',
+      caption: 'With the team and performing artists on stage at Koridor Niaga 2026',
+    },
   },
 ];
 
