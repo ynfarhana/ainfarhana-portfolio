@@ -14,7 +14,7 @@ export default function Achievements() {
           {awards.map((a) => {
             const Icon = icons[a.icon] || Award;
             return (
-              <Reveal as="article" key={a.title + a.org} className={`card award${a.points ? ' award-detailed' : ''}`}>
+              <Reveal as="article" key={a.title + a.org} className={`card award${a.points || a.image ? ' award-detailed' : ''}`}>
                 <span className="award-icon" aria-hidden="true">
                   <Icon />
                 </span>
@@ -30,8 +30,8 @@ export default function Achievements() {
                     </ul>
                   )}
                   {a.image && (
-                    <figure className="timeline-photo">
-                      <img src={a.image.src} alt={a.image.alt} loading="lazy" decoding="async" width="720" height="576" />
+                    <figure className={`timeline-photo${a.image.height > a.image.width ? ' portrait' : ''}`}>
+                      <img src={a.image.src} alt={a.image.alt} loading="lazy" decoding="async" width={a.image.width} height={a.image.height} />
                       {a.image.caption && <figcaption>{a.image.caption}</figcaption>}
                     </figure>
                   )}

@@ -514,6 +514,7 @@ a:hover { color: var(--blue-dark); }
   border-radius: 12px;
   border: 1px solid var(--border);
 }
+.timeline-photo.portrait { max-width: 340px; }
 .timeline-photo figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
 .bullets { margin-top: 0.85rem; padding-left: 1.1rem; display: grid; gap: 0.4rem; }
 .bullets li::marker { color: var(--blue); }

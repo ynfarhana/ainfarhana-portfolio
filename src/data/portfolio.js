@@ -426,6 +426,13 @@ export const awards = [
     title: "Dean's List Award",
     org: 'Universiti Sains Malaysia (USM)',
     detail: 'Semester I, Academic Session 2025/2026',
+    image: {
+      src: '/awards/deans-list.jpg',
+      alt: 'Nurul Ain Farhana smiling and holding her Sijil Dekan (Dean\'s List certificate) on the USM campus',
+      caption: "Receiving my Dean's List certificate (Sijil Dekan)",
+      width: 640,
+      height: 800,
+    },
   },
   {
     title: 'Athlete',
@@ -441,6 +448,8 @@ export const awards = [
       src: '/awards/sukapps-frisbee.jpg',
       alt: 'Mixed frisbee team of ten students in an indoor sports hall, smiling and holding up their medals',
       caption: 'Mixed Frisbee Indoor team with our 2nd place medals',
+      width: 720,
+      height: 576,
     },
   },
 ];
