@@ -1,5 +1,7 @@
 # Nurul Ain Farhana — Portfolio
 
+**Live site:** https://ainfarhana-portfolio.vercel.app/
+
 Personal portfolio website for a Software Engineering undergraduate at Universiti Sains Malaysia (USM), built for Software Development and Data Analytics internship applications.
 
 **Stack:** React 18 · Vite · React Router · plain CSS (CSS variables) · Lucide React icons · deployed on Vercel
