@@ -8,6 +8,7 @@ export const profile = {
   name: 'Nurul Ain Farhana',
   fullName: 'Nurul Ain Farhana Binti Mohd Paras',
   initials: 'AF',
+  photo: '/profile.jpg',
   location: 'Penang, Malaysia',
   eyebrow: 'Software Engineering Student · USM',
   headline: 'Building thoughtful digital solutions through software and data.',

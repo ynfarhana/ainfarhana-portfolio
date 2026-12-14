@@ -324,7 +324,20 @@ a:hover { color: var(--blue-dark); }
   box-shadow: 0 24px 48px rgba(23, 37, 84, 0.25);
   transform: rotate(-4deg);
 }
-.hero-art .dot { position: absolute; border-radius: 50%; }
+.hero-art .tile.photo {
+  inset: 6% 20%;
+  overflow: hidden;
+  border: 4px solid var(--card);
+  transform: rotate(-3deg);
+}
+.hero-art .tile.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.hero-art .dot { position: absolute; border-radius: 50%; z-index: 1; }
 .hero-art .dot.d1 { width: 18%; height: 18%; right: 6%; top: 14%; background: var(--blue); }
 .hero-art .dot.d2 { width: 9%; height: 9%; left: 10%; bottom: 14%; background: var(--navy); opacity: 0.85; }
 .hero-art .bar {

@@ -39,13 +39,21 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-art" aria-hidden="true">
-          <div className="ring" />
-          <div className="bar" />
-          <div className="bar b2" />
-          <div className="dot d1" />
-          <div className="dot d2" />
-          <div className="tile">{profile.initials}</div>
+        <div className="hero-art">
+          <div className="ring" aria-hidden="true" />
+          <div className="bar" aria-hidden="true" />
+          <div className="bar b2" aria-hidden="true" />
+          <div className="dot d1" aria-hidden="true" />
+          <div className="dot d2" aria-hidden="true" />
+          <div className="tile photo">
+            <img
+              src={profile.photo}
+              alt={`Portrait of ${profile.name} at Universiti Sains Malaysia`}
+              width="380"
+              height="532"
+              fetchpriority="high"
+            />
+          </div>
         </div>
       </div>
     </section>
