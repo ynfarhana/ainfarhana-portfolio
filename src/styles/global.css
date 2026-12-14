@@ -510,7 +510,6 @@ a:hover { color: var(--blue-dark); }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 12px;
   border: 1px solid var(--border);
@@ -528,7 +527,7 @@ a:hover { color: var(--blue-dark); }
 }
 
 /* ---------- Awards ---------- */
-.award { padding: 1.5rem 1.6rem; display: flex; align-items: center; gap: 1.25rem; max-width: 680px; }
+.award { padding: 1.5rem 1.6rem; display: flex; align-items: center; gap: 1.25rem; max-width: 760px; }
 .award-icon {
   flex: none;
   width: 56px;
@@ -543,6 +542,9 @@ a:hover { color: var(--blue-dark); }
 .award h3 { font-size: 1.15rem; }
 .award p { color: var(--muted); font-size: 0.95rem; margin-top: 0.15rem; }
 .award p.org { color: var(--text); }
+.award-list { display: grid; gap: 1.25rem; }
+.award.award-detailed { align-items: flex-start; }
+.award.award-detailed .bullets { margin-top: 0.75rem; }
 
 /* ---------- Contact ---------- */
 .contact-card {

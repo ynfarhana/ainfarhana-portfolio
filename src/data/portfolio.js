@@ -427,4 +427,20 @@ export const awards = [
     org: 'Universiti Sains Malaysia (USM)',
     detail: 'Semester I, Academic Session 2025/2026',
   },
+  {
+    title: 'Athlete',
+    org: 'SUKAPPS (Sukan Antara Pusat Pengajian Sains) 2026',
+    detail: '2026',
+    icon: 'medal',
+    points: [
+      'Represented my academic school as a participant in the Mixed Frisbee Indoor competition.',
+      'Collaborated with teammates and demonstrated teamwork and sportsmanship throughout the competition.',
+      'Achieved 2nd Place in the Mixed Frisbee Indoor competition.',
+    ],
+    image: {
+      src: '/awards/sukapps-frisbee.jpg',
+      alt: 'Mixed frisbee team of ten students in an indoor sports hall, smiling and holding up their medals',
+      caption: 'Mixed Frisbee Indoor team with our 2nd place medals',
+    },
+  },
 ];
